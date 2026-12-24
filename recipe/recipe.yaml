@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pymodbus
-  version: "3.16.3"
+  version: "3.17.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pymodbus-${{ version }}.tar.gz
-  sha256: 4f1c36b764304356e13a74732f85175c5f661aceaa25b7e7dd0faa340ac03a15
+  sha256: 7dbfcd85672f062b5482c843c08d5b351400605e08f7cbd3d63dbc122c530a01
 
 build:
   number: 0
